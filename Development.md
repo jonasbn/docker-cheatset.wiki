@@ -26,6 +26,6 @@ REF: [Blog post: "Create docker image on Apple Silicon M1 Mac"](https://lakhan.m
 
 Since `cheatset` relies on SQLite, it is not possible to use the _slim_ variation of the base image out of the box
 
-See: [Cheatset GitHub repository](https://github.com/Kapeli/cheatset), [`cheatset.gemspec`](https://github.com/Kapeli/cheatset/blob/master/cheatset.gemspec) and the `Dockerfile`.
+See: [Cheatset GitHub repository](https://github.com/Kapeli/cheatset), [`cheatset.gemspec`](https://github.com/Kapeli/cheatset/blob/master/cheatset.gemspec) and the `Dockerfile` in this repository.
 
 - List of official [Ruby Docker images](https://hub.docker.com/_/ruby)
