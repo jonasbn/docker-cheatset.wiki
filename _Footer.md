@@ -1,0 +1,1 @@
+- Docker image for Dash.app cheat sheet generators who do not have a Ruby toolchain
